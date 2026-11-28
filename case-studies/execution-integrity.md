@@ -1,19 +1,17 @@
 # Execution integrity
 
-## The problem
+A timeout tells the caller that its wait has ended. To decide what to do next, the Core needs to know how far the attempt got.
 
-A request can time out before dispatch or after an external action has been admitted. The same visible timeout can therefore represent different underlying outcomes.
+## Before admission
 
-## The decision
+The Core checks whether an action may proceed. While those checks are pending, the deadline can expire. In the recorded software test, the wait was released after expiry. The attempt stayed closed and sent no command.
 
-The stable core distinguishes execution admission from completion. Before admission, dispatch can be prevented. After admission, the outcome may remain unknown. Recovery respects that distinction rather than assuming a failed response means a failed action.
+## After dispatch
 
-## Illustrative scenario
+A second test allowed the command to go out and withheld the reply past the deadline. The Core reported an unknown outcome. A late reply and a subsequent resume did not dispatch the command again. Repeating a request at this point could repeat an effect that already happened.
 
-Imagine a request to start a fictional device. If the request is prevented before dispatch, no command is sent. If the acknowledgement is lost after admission, the device may already have started. An automatic retry is not necessarily safe.
+## What the evidence covers
 
-## Validation and boundaries
-
-The project records targeted tests of execution admission and recovery. These properties are scoped to coordination within a running core; they do not establish distributed exactly-once execution.
+These observations come from a targeted software verification recorded for the stable Core. They concern coordination of a particular attempt within a running Core. A transport acknowledgement, a physical effect and recovery across independent processes each need their own evidence. Distributed exactly-once execution and physical device behaviour are outside the scope of these tests.
 
 [Back to Karmen](../README.md)

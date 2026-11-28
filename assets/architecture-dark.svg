@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" role="img"><rect width="1000" height="430" rx="18" fill="#0B1420"/><text x="32" y="38" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9CB3C6" text-anchor="start">01 / CONCEPTUAL ARCHITECTURE</text><path d="M500 132 V165 M330 205 H165 V275 M670 205 H835 V275 M500 245 V265 H390 V350 M500 265 H610 V350" fill="none" stroke="#344B60" stroke-width="2"/><rect x="340" y="62" width="320" height="70" rx="12" fill="#152536" stroke="#344B60"/><text x="500.0" y="93" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#EDF3F7" text-anchor="middle">User interfaces</text><text x="500.0" y="117" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#9CB3C6" text-anchor="middle">Requests / responses</text><rect x="330" y="165" width="340" height="80" rx="12" fill="#152536" stroke="#344B60"/><text x="500" y="198" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#A9D8ED" text-anchor="middle">KARMEN CORE</text><text x="500" y="224" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#9CB3C6" text-anchor="middle">Policy / validation / orchestration</text><rect x="25" y="275" width="280" height="70" rx="12" fill="#152536" stroke="#344B60"/><text x="165.0" y="306" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#EDF3F7" text-anchor="middle">Local inference</text><text x="165.0" y="330" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#9CB3C6" text-anchor="middle">Proposes</text><rect x="695" y="275" width="280" height="70" rx="12" fill="#152536" stroke="#344B60"/><text x="835.0" y="306" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#EDF3F7" text-anchor="middle">Authorized tools</text><text x="835.0" y="330" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#9CB3C6" text-anchor="middle">Execute</text><rect x="250" y="350" width="280" height="65" rx="12" fill="#152536" stroke="#344B60"/><text x="390.0" y="381" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#EDF3F7" text-anchor="middle">Consent-based memory</text><text x="390.0" y="405" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#9CB3C6" text-anchor="middle">Retains</text><rect x="550" y="350" width="280" height="65" rx="12" fill="#152536" stroke="#344B60"/><text x="690.0" y="381" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#EDF3F7" text-anchor="middle">Action history</text><text x="690.0" y="405" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#9CB3C6" text-anchor="middle">Records</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 237" font-family="system-ui, Arial, sans-serif">
+  <title>Responsibilities in the Core</title>
+  <rect width="480" height="237" rx="8" fill="#0B1420"/>
+  <g fill="#203448" stroke="#A9D8ED" stroke-width="2">
+    <rect x="16" y="16" width="184" height="50" rx="6"/>
+    <rect x="280" y="16" width="184" height="50" rx="6"/>
+    <rect x="16" y="100" width="184" height="56" rx="6"/>
+    <rect x="16" y="185" width="184" height="40" rx="6"/>
+  </g>
+  <g fill="none" stroke="#A9D8ED" stroke-width="3" stroke-linejoin="round">
+    <path d="M108 68V96 M101 88L108 96L115 88"/>
+    <path d="M108 158V181 M101 173L108 181L115 173"/>
+    <path d="M201 128H372V70 M365 78L372 70L379 78"/>
+  </g>
+  <g fill="#EDF3F7" text-anchor="middle" font-size="26">
+    <text x="108" y="49">Inference</text><text x="372" y="49">Memory</text>
+    <text x="108" y="137" font-weight="700">Core</text><text x="108" y="214">Tool</text>
+  </g>
+  <text x="216" y="157" fill="#A9D8ED" font-size="22">With consent</text>
+</svg>

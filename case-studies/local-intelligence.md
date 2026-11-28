@@ -1,17 +1,17 @@
 # Local intelligence
 
-## The problem
+A well-formed tool request can still ask for an inappropriate action. Karmen separates three decisions that would otherwise be easy to confuse.
 
-A model can produce a structurally valid response that is still semantically inappropriate. A valid tool proposal is not necessarily an authorized action.
+1. **Inference.** A replaceable provider interprets the request. The stable implementation includes a deterministic provider for controlled inputs and an adapter for local inference with llama.cpp.
+2. **Validation.** The Core checks the response structure and semantic constraints. A proposal can be rejected before any tool runs.
+3. **Authorisation.** A valid proposal is evaluated against the applicable tool policy. Some actions require a person’s confirmation before dispatch.
 
-## The decision
+## What a person can change
 
-Karmen separates the inference provider, runtime validation and execution policy. The stable implementation supports a deterministic provider and a local llama.cpp adapter. Model outputs are checked for structure and semantic consistency before applicable execution policies are evaluated.
+Personal memory is separate from conversational context and retrieved knowledge. Tests exercise the requirement for explicit consent to save a memory, as well as reviewing, correcting and deleting it. The model’s ability to suggest a memory does not grant permission to retain it.
 
-Personal memory requires consent and remains distinct from conversation context and retrieved knowledge.
+## What the tests establish
 
-## Evaluation
-
-Simulated providers test software contracts independently of real-model evaluations. Passing a contract test does not establish conversational quality. Model selection and Spanish/Basque language quality remain open evaluation goals.
+A controlled provider can return a known proposal so a test can check how the Core handles it. This isolates the software contract from variations in the model’s output. Assessing whether a real model understood a speaker or responded well in Spanish or Basque requires separate evaluation. Those language-quality questions remain open.
 
 [Back to Karmen](../README.md)
